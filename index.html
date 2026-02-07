@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Will You Be My Valentine? 💘</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main class="stage">
+      <div class="glow-orb orb-1" aria-hidden="true"></div>
+      <div class="glow-orb orb-2" aria-hidden="true"></div>
+      <div class="glow-orb orb-3" aria-hidden="true"></div>
+
+      <section class="card" aria-label="Valentine question card">
+        <div class="top">
+          <div class="badge">💌 Valentine Request</div>
+          <h1 class="title">Will you be my Valentine?</h1>
+          <p class="subtitle">
+            I promise to be the best partner you could ever get 😢.
+          </p>
+        </div>
+
+        <div class="art" aria-hidden="true">
+          <div class="heart heart-a"></div>
+          <div class="heart heart-b"></div>
+          <div class="heart heart-c"></div>
+          <div class="sparkles"></div>
+        </div>
+
+        <div class="actions">
+          <button id="yesBtn" class="btn yes" type="button">
+            Yes 💖
+          </button>
+
+          <button id="noBtn" class="btn no" type="button">
+            No 🙈
+          </button>
+        </div>
+
+        <p id="hint" class="hint">
+          Choose wisely… the universe is watching 👀✨
+        </p>
+      </section>
+
+      <div id="confetti" class="confetti" aria-hidden="true"></div>
+
+      <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+        <div class="modal-card">
+          <h2 id="modalTitle">YAYYYY!! 💘</h2>
+          <p id="modalText">
+            God save you say you said Yes, you for click no nah, abi you wan click no? 🥰🌹
+          </p>
+          <button id="restartBtn" class="btn yes" type="button">Click No😡</button>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
